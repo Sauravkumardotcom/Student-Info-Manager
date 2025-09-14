@@ -53,7 +53,7 @@ class StudentManager{
     }
 }
 // Main class (CLI)
-public class Main {
+public class StudentInfoManagerApp {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         StudentManager manager = new StudentManager();
